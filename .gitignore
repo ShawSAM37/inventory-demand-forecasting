@@ -1,7 +1,18 @@
-venv/
-.venv/
+# Python
 __pycache__/
-*.pyc
-wms.db
-forecasts/
-comparisons/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local database (re-create with `python -m inventory_forecast seed`)
+data/
+*.db

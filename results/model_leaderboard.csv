@@ -1,0 +1,7 @@
+model,RMSSE,MASE,WAPE,Bias,products_won
+prophet,0.7315,0.7912,0.6399,-0.0528,9
+weekday_average,0.7732,0.8451,0.6762,0.0146,0
+croston_sba,0.9513,1.125,0.8094,-0.0104,1
+moving_average,0.9525,1.1273,0.8187,0.0138,0
+seasonal_naive,1.0368,1.0902,0.8484,0.0634,0
+naive,1.2381,1.377,0.9402,0.0858,0

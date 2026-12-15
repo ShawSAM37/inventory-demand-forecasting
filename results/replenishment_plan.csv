@@ -1,0 +1,11 @@
+product_code,model,on_hand,lead_time_days,avg_daily_forecast,lead_time_demand,sigma_lead_time,safety_stock,reorder_point,order_up_to,days_of_cover,reorder_now,order_qty,order_value,baseline_safety_stock
+BIT-076,prophet,750,14,28.31,387.5,39.8,66,454,655,26.5,False,0,0.0,127
+CPL-T45,prophet,112,14,4.83,64.2,11.6,20,85,120,23.2,False,0,0.0,27
+FLT-HYD,prophet,65,14,2.74,34.8,9.4,16,51,71,23.8,False,0,0.0,33
+GLV-NIT,prophet,1085,5,63.36,279.4,64.9,107,387,828,17.1,False,0,0.0,123
+GRS-400,prophet,1010,7,35.7,247.9,40.2,67,315,570,28.3,False,0,0.0,86
+HSE-12,prophet,26,10,1.69,20.9,16.6,28,49,59,15.4,True,33,1848.0,31
+OIL-H20,prophet,124,10,3.58,32.7,10.9,18,51,77,34.7,False,0,0.0,43
+ORK-KIT,croston_sba,15,7,1.29,9.0,8.2,14,24,33,11.6,True,18,396.0,18
+ROD-T45,prophet,179,21,6.85,144.4,25.8,43,188,235,26.1,True,56,17360.0,73
+SHK-T45,prophet,46,21,1.29,28.6,12.9,22,51,59,35.6,True,13,5460.0,40
