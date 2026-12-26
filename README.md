@@ -253,3 +253,9 @@ results/          generated report: CSVs, summary.md, figures/
 
 Python · SQLAlchemy 2.0 · SQLite/PostgreSQL · FastAPI · pandas · NumPy ·
 Prophet · Matplotlib · Streamlit/Altair · pytest · Ruff · GitHub Actions
+
+## Author & License
+
+Sameer Shaw — [shawsam37.github.io](https://shawsam37.github.io) · [GitHub](https://github.com/ShawSAM37)
+
+Released under the [MIT License](LICENSE).
