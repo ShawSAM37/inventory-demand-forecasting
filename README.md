@@ -12,6 +12,8 @@ points and order quantities.
 on simulated data. It contains no Sandvik data, systems or proprietary
 information, and the item names are generic industrial consumables.
 
+**[Read the case study →](https://shawsam37.github.io/work/inventory/)**
+
 ![Back-test accuracy by product and model](results/figures/accuracy_heatmap.png)
 
 ## Results at a glance
